@@ -1,0 +1,11 @@
+{
+  "newFileLocation": "folder",
+  "newFileFolderPath": "inbox",
+  "attachmentFolderPath": "sources/attachments",
+  "alwaysUpdateLinks": true,
+  "userIgnoreFilters": [
+    "tools/",
+    "docs/",
+    "templates/"
+  ]
+}

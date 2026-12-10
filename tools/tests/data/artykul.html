@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Fixtures w pytest | Blog Anny</title>
+<meta property="og:title" content="Fixtures w pytest">
+<meta name="author" content="Anna Nowak">
+<meta property="article:published_time" content="2026-11-10T08:00:00Z">
+</head>
+<body>
+<nav><a href="/">Start</a> <a href="/o-mnie">O mnie</a> <a href="/kontakt">Kontakt</a></nav>
+<article>
+<h1>Fixtures w pytest</h1>
+<p>Fixture to funkcja, która przygotowuje dane albo zasoby dla testu i sprząta po nim, gdy test się skończy. Więcej przykładów jest w <a href="/docs/fixtures">dokumentacji</a>, do której warto wracać.</p>
+<h2>Zakres</h2>
+<pre><code class="language-python">@pytest.fixture(scope="session")
+def db():
+    conn = connect()
+    yield conn
+    conn.close()
+</code></pre>
+<p>Zakres <code>session</code> ma sens wtedy, gdy przygotowanie zasobu jest drogie, na przykład przy połączeniu z bazą danych. W pozostałych przypadkach lepiej zostać przy domyślnym zakresie funkcji.</p>
+<figure><img src="/img/a.png" alt="diagram zakresów"></figure>
+<table>
+<tr><th>Zakres</th><th>Kiedy</th></tr>
+<tr><td>function</td><td>domyślnie, świeży zasób dla każdego testu</td></tr>
+<tr><td>session</td><td>raz na całe uruchomienie testów</td></tr>
+</table>
+<p>日本語の例文もあります。「から」は話し手の主観的な理由を表し、「ので」は客観的な理由を表すことが多いです。例えば、雨が降っているので試合は中止になりました。寒いから窓を閉めてください。このように、二つの表現は似ていますが、使い方が少し違います。丁寧な依頼や謝罪の場面では「ので」の方が自然だと言われています。</p>
+</article>
+<footer><a href="/cookies">Polityka cookies</a> © 2026 Blog Anny</footer>
+</body>
+</html>
