@@ -1,3 +1,11 @@
+---
+typ: zrodlo
+rodzaj: wklejka
+tytul: 'Pytest fixtures: what scope really does'
+dodano: 2026-12-10
+przetworzono: true
+notatki: ["[[Fixtures w pytest — zakres i współdzielenie]]"]
+---
 Pytest fixtures: what scope really does
 
 Fixtures run before (and after) your tests. The part people miss is *scope*: a fixture is created once per `function` (default), `class`, `module`, `package` or `session`.

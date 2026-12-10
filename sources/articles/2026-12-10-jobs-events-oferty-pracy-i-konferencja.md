@@ -1,3 +1,11 @@
+---
+typ: zrodlo
+rodzaj: wklejka
+tytul: Jobs & Events — oferty pracy i konferencja
+dodano: 2026-12-10
+przetworzono: true
+notatki: []
+---
 JOBS & EVENTS
 
 Senior Python Developer, ExampleCorp, remote. Aplikuj do piątku!
